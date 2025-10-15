@@ -1,0 +1,283 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\views\\addeventdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\views\\addeventdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\views\\localeventswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\views\\localeventswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\reportissueswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\reportissueswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\views\\localeventswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\views\\localeventswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\views\\addeventdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\views\\addeventdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\reportissueswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\reportissueswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\data\\eventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\data\\eventrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\data\\issuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\data\\issuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\wpfmunicipalreport.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\wpfmunicipalreport.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\services\\recommendationengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\services\\recommendationengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\models\\issue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\models\\issue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|c:\\users\\lab_services_student\\source\\repos\\wpfmunicipalreport\\wpfmunicipalreport\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2A57520-D9BE-40C1-AE16-8F41A24F8C8A}|WpfMunicipalReport\\WpfMunicipalReport.csproj|solutionrelative:wpfmunicipalreport\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\MainWindow.xaml",
+              "RelativeToolTip": "WpfMunicipalReport\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-14T19:13:44.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LocalEventsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Views\\LocalEventsWindow.xaml",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\Views\\LocalEventsWindow.xaml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Views\\LocalEventsWindow.xaml",
+              "RelativeToolTip": "WpfMunicipalReport\\Views\\LocalEventsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-14T19:21:36.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddEventDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Views\\AddEventDialog.xaml",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\Views\\AddEventDialog.xaml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Views\\AddEventDialog.xaml",
+              "RelativeToolTip": "WpfMunicipalReport\\Views\\AddEventDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-14T19:20:17.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LocalEventsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Views\\LocalEventsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\Views\\LocalEventsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Views\\LocalEventsWindow.xaml.cs",
+              "RelativeToolTip": "WpfMunicipalReport\\Views\\LocalEventsWindow.xaml.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:21:58.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportIssuesWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\ReportIssuesWindow.xaml",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\ReportIssuesWindow.xaml",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\ReportIssuesWindow.xaml",
+              "RelativeToolTip": "WpfMunicipalReport\\ReportIssuesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-14T19:24:38.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReportIssuesWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\ReportIssuesWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\ReportIssuesWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\ReportIssuesWindow.xaml.cs",
+              "RelativeToolTip": "WpfMunicipalReport\\ReportIssuesWindow.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAywCEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:24:59.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddEventDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Views\\AddEventDialog.xaml.cs",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\Views\\AddEventDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Views\\AddEventDialog.xaml.cs",
+              "RelativeToolTip": "WpfMunicipalReport\\Views\\AddEventDialog.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:20:57.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfMunicipalReport\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:13:39.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EventRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Data\\EventRepository.cs",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\Data\\EventRepository.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Data\\EventRepository.cs",
+              "RelativeToolTip": "WpfMunicipalReport\\Data\\EventRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:15:42.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WpfMunicipalReport.csproj",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\WpfMunicipalReport.csproj",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\WpfMunicipalReport.csproj",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\WpfMunicipalReport.csproj",
+              "RelativeToolTip": "WpfMunicipalReport\\WpfMunicipalReport.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-14T19:14:41.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IssueRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Data\\IssueRepository.cs",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\Data\\IssueRepository.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Data\\IssueRepository.cs",
+              "RelativeToolTip": "WpfMunicipalReport\\Data\\IssueRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAcwDwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:17:09.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RecommendationEngine.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Services\\RecommendationEngine.cs",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\Services\\RecommendationEngine.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Services\\RecommendationEngine.cs",
+              "RelativeToolTip": "WpfMunicipalReport\\Services\\RecommendationEngine.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAYwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:19:07.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Issue.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Models\\Issue.cs",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\Models\\Issue.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Models\\Issue.cs",
+              "RelativeToolTip": "WpfMunicipalReport\\Models\\Issue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:18:16.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "WpfMunicipalReport\\Models\\Event.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\WpfMunicipalReport\\WpfMunicipalReport\\Models\\Event.cs",
+              "RelativeToolTip": "WpfMunicipalReport\\Models\\Event.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:17:49.463Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 211,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

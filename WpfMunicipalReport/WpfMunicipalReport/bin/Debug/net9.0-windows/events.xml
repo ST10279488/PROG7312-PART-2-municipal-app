@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Event>
+    <Id>d93769e6-177a-4d62-9656-5731ffce5d97</Id>
+    <Title>Community Clean-Up</Title>
+    <Category>Sanitation</Category>
+    <Description>Join neighbours to clean up the park.</Description>
+    <Date>2025-10-17T00:00:00+02:00</Date>
+    <Priority>2</Priority>
+    <Tags>
+      <string>community</string>
+      <string>cleanup</string>
+    </Tags>
+  </Event>
+  <Event>
+    <Id>1c0930c5-53da-4986-a6f1-ce558501e277</Id>
+    <Title>Road Safety Workshop</Title>
+    <Category>Roads</Category>
+    <Description>Workshop about road safety.</Description>
+    <Date>2025-10-21T00:00:00+02:00</Date>
+    <Priority>1</Priority>
+    <Tags>
+      <string>safety</string>
+      <string>roads</string>
+    </Tags>
+  </Event>
+  <Event>
+    <Id>a4438764-4947-4466-b35b-73fdb39a9d83</Id>
+    <Title>Electricity Maintenance Notice</Title>
+    <Category>Utilities</Category>
+    <Description>Scheduled maintenance for suburb.</Description>
+    <Date>2025-10-16T00:00:00+02:00</Date>
+    <Priority>3</Priority>
+    <Tags>
+      <string>electricity</string>
+      <string>maintenance</string>
+    </Tags>
+  </Event>
+  <Event>
+    <Id>a0656864-b14c-41a0-a835-e836ab4f12bb</Id>
+    <Title>Tree Planting Day</Title>
+    <Category>Parks &amp; Recreation</Category>
+    <Description>Plant trees in the community park.</Description>
+    <Date>2025-10-28T00:00:00+02:00</Date>
+    <Priority>2</Priority>
+    <Tags>
+      <string>trees</string>
+      <string>environment</string>
+    </Tags>
+  </Event>
+  <Event>
+    <Id>a1fae41a-e964-4112-b8f8-366062b7c80f</Id>
+    <Title>Market Day</Title>
+    <Category>Community</Category>
+    <Description>Local artisans market.</Description>
+    <Date>2025-10-19T00:00:00+02:00</Date>
+    <Priority>4</Priority>
+    <Tags>
+      <string>market</string>
+      <string>community</string>
+    </Tags>
+  </Event>
+  <Event>
+    <Id>f3568cbc-a644-4771-bf3f-6d4c3cfca685</Id>
+    <Title>Movie Night</Title>
+    <Category>Community</Category>
+    <Description />
+    <Date>2025-10-14T00:00:00+02:00</Date>
+    <Priority>3</Priority>
+    <Tags>
+      <string>movie</string>
+      <string>community</string>
+    </Tags>
+  </Event>
+  <Event>
+    <Id>5bd2a358-8c75-4a3d-b7fe-330b49976282</Id>
+    <Title>Neighborhood Health Awareness Fair</Title>
+    <Category>Health</Category>
+    <Description>A free health fair providing check-ups, vaccination information, and wellness workshops for all residents.
+Local clinics and volunteers will be available to answer questions and provide guidance on healthy living.</Description>
+    <Date>2025-11-15T00:00:00</Date>
+    <Priority>3</Priority>
+    <Tags>
+      <string>health</string>
+      <string>neighborhood</string>
+    </Tags>
+  </Event>
+  <Event>
+    <Id>ef04562b-5651-4897-aad4-6db53511efeb</Id>
+    <Title>STEM Workshop for Students</Title>
+    <Category>Education</Category>
+    <Description>A hands-on workshop for students aged 12–18 focusing on Science, Technology, Engineering, and Math (STEM).
+Participants will build simple robotics projects and learn problem-solving skills from local educators and volunteers.</Description>
+    <Date>2025-12-05T00:00:00</Date>
+    <Priority>3</Priority>
+    <Tags>
+      <string>workshot</string>
+      <string>education</string>
+    </Tags>
+  </Event>
+</ArrayOfEvent>
